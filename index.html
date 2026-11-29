@@ -3,13 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlatesBoss Publisher</title>
-<style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#222}h1{font-size:26px}</style>
+<title>PlatesBoss Publisher — Publish your factory videos to TikTok</title>
+<meta name="description" content="PlatesBoss Publisher lets the Plates Boss paper tableware factory publish its own factory videos to its own TikTok account through TikTok's official Content Posting API.">
+<link rel="icon" href="favicon.ico">
+<link rel="icon" type="image/png" href="icon-1024.png">
+<link rel="apple-touch-icon" href="icon-1024.png">
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#222}
+h1{font-size:30px;line-height:1.25}
+h2{font-size:21px;margin-top:36px;color:#14532d}
+header.site{display:flex;align-items:center;gap:14px;padding:14px 0 18px;border-bottom:1px solid #e5e5e5;margin-bottom:10px}header.site img{height:64px;width:64px;border-radius:12px}header.site .brand{font-weight:700;font-size:20px;color:#14532d}header.site .brandlink{display:flex;align-items:center;gap:14px;text-decoration:none}header.site nav{margin-left:auto;font-size:15px;white-space:nowrap}header.site nav a{margin-left:16px}
+.hero{margin:26px 0 10px}
+.hero p{font-size:18px;color:#333}
+.steps{margin:0;padding-left:22px}
+.steps li{margin-bottom:8px}
+.faq p{margin:6px 0 14px}
+footer.site{margin-top:44px;padding-top:18px;border-top:1px solid #e5e5e5;color:#666;font-size:14px}
+footer.site img{height:28px;width:28px;border-radius:6px;vertical-align:middle;margin-right:8px}
+</style>
 </head>
 <body>
-<h1>PlatesBoss Publisher</h1>
-<p>PlatesBoss Publisher is a personal publishing tool used by a paper tableware factory owner in China to post his own factory videos to his own TikTok account through TikTok's official Content Posting API.</p>
-<p>The owner prepares a video, caption and hashtags, signs in with his own TikTok account, and publishes — no manual uploading in the TikTok app needed.</p>
+<header class="site">
+<a href="index.html" class="brandlink"><img src="icon-1024.png" alt="PlatesBoss Publisher logo"><span class="brand">PlatesBoss Publisher</span></a>
+<nav><a href="index.html">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav>
+</header>
+
+<div class="hero">
+<h1>Publish your factory videos to TikTok</h1>
+<p>PlatesBoss Publisher is the publishing tool of Plates Boss, a paper tableware factory in Shandong, China. It posts the factory's own videos to its own TikTok account — straight from the browser, through TikTok's official Content Posting API. No manual uploading in the TikTok app.</p>
+</div>
+
+<h2>What it does</h2>
+<p>The owner prepares a video, caption and hashtags, signs in with his own TikTok account, and publishes. The app uploads the video and publishes it with the caption the owner approved, then shows the post status. It only ever touches the account that authorized it — it does not access other TikTok users, messages, followers or any content beyond what is needed to publish.</p>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li><strong>Connect TikTok.</strong> Authorize the app with TikTok Login Kit, using the TikTok account you own or are authorized to manage.</li>
+<li><strong>Prepare your video.</strong> Choose the factory video, write the caption and add hashtags in the PlatesBoss Publisher tool.</li>
+<li><strong>Publish.</strong> The app uploads the video through TikTok's Content Posting API with Direct Post and publishes it to your own account.</li>
+</ol>
 
 <section id="platesboss-connect" style="margin:32px 0">
   <p>
@@ -52,6 +84,31 @@
     <p id="pb-error-text" style="font-family:monospace;font-size:13.5px"></p>
   </div>
 </section>
+
+<h2>Who it is for</h2>
+<p>PlatesBoss Publisher is built for the Plates Boss business — a manufacturer of bagasse molded paper tableware (plates, bowls, cups, boxes and trays) — to share real factory life with buyers: pulping, molding, quality checks, packing and loading. The app only connects TikTok accounts the user owns or is fully authorized to manage.</p>
+
+<h2>Your data and privacy</h2>
+<p>The app receives your basic TikTok profile information and an access token when you authorize it, and processes only the videos, captions and hashtags you provide for publishing. It does not sell personal data and does not share data with third parties for advertising or analytics. Read the full <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-of-service.html">Terms of Service</a>.</p>
+
+<div class="faq">
+<h2>Frequently asked questions</h2>
+<p><strong>Do I need to install anything?</strong><br>
+No. PlatesBoss Publisher runs in the browser. Connecting your TikTok account happens on this page.</p>
+<p><strong>What permissions does the app ask for?</strong><br>
+Only the scopes it needs to publish: <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code>.</p>
+<p><strong>Can I disconnect the app?</strong><br>
+Yes, at any time in your TikTok account settings (Settings and privacy &rarr; Manage app permissions). Revoking access immediately stops all future publishing.</p>
+</div>
+
+<h2>Contact</h2>
+<p>Operator: PlatesBoss Publisher<br>
+Email: <a href="mailto:4013694@gmail.com">4013694@gmail.com</a></p>
+
+<footer class="site">
+<p><img src="icon-1024.png" alt="PlatesBoss Publisher logo"> PlatesBoss Publisher &mdash; &copy; 2026 Plates Boss. All rights reserved.</p>
+<p><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a> &middot; <a href="index.html">Home</a></p>
+</footer>
 
 <script>
 (function () {
@@ -123,11 +180,5 @@
   }
 })();
 </script>
-
-<p>
-<a href="privacy-policy.html">Privacy Policy</a> ·
-<a href="terms-of-service.html">Terms of Service</a>
-</p>
-<p>Contact: 4013694@gmail.com</p>
 </body>
 </html>
